@@ -1,0 +1,76 @@
+{
+  "game": {
+    "window_width": 400,
+    "window_height": 600,
+    "fps": 60,
+    "title": "🐾 Pixel Tamagotchi"
+  },
+  "tamagotchi": {
+    "initial_name": "Pixel Buddy",
+    "initial_hunger": 50,
+    "initial_happiness": 75,
+    "initial_energy": 80,
+    "initial_health": 80
+  },
+  "mechanics": {
+    "stat_decay_rate": 0.001,
+    "stat_max": 100,
+    "stat_min": 0,
+    "save_interval_seconds": 30,
+    "critical_hunger_threshold": 90,
+    "critical_happiness_threshold": 20,
+    "critical_energy_threshold": 20
+  },
+  "actions": {
+    "feed": {
+      "hunger_reduction": 30,
+      "happiness_increase": 10,
+      "duration_seconds": 1.0
+    },
+    "play": {
+      "happiness_increase": 25,
+      "energy_cost": 20,
+      "hunger_increase": 15,
+      "duration_seconds": 1.5,
+      "min_energy_required": 20
+    },
+    "sleep": {
+      "energy_recovery": 40,
+      "hunger_increase": 20,
+      "duration_seconds": 2.0
+    },
+    "pet": {
+      "happiness_increase": 15,
+      "health_increase": 5
+    }
+  },
+  "graphics": {
+    "sprite_size": 80,
+    "button_width": 80,
+    "button_height": 40,
+    "stat_bar_width": 150,
+    "stat_bar_height": 16,
+    "enable_animations": true,
+    "use_enhanced_graphics": true
+  },
+  "colors": {
+    "background": [220, 240, 255],
+    "border": [100, 150, 200],
+    "text_primary": [50, 50, 50],
+    "text_secondary": [100, 100, 100],
+    "button_normal": [100, 150, 200],
+    "button_hover": [120, 170, 220],
+    "hunger_bar": [255, 150, 100],
+    "happiness_bar": [255, 200, 100],
+    "energy_bar": [100, 200, 255],
+    "health_bar": [100, 200, 100],
+    "health_bar_low": [200, 50, 50]
+  },
+  "features": {
+    "enable_sound": false,
+    "enable_save_loading": true,
+    "enable_rebirth": true,
+    "enable_sickness": true,
+    "enable_keyboard_shortcuts": true
+  }
+}
